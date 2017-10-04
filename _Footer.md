@@ -1,1 +1,1 @@
-© 2017 IntraFind Software AG
+© 2017 IntraFind Software AG. All rights reserved.
